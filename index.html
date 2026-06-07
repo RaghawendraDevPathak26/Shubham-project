@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance Risk Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>
+        <i class="fa-solid fa-calendar-check"></i>
+        Attendance Risk Tracker
+    </h1>
+</header>
+
+<div class="container">
+
+    <div class="input-card">
+
+        <label>Total Classes Conducted</label>
+        <input type="number" id="total" placeholder="Enter total classes">
+
+        <label>Classes Attended</label>
+        <input type="number" id="attended" placeholder="Enter attended classes">
+
+        <button onclick="calculateAttendance()">
+            Check Attendance
+        </button>
+
+        <div class="info-box">
+            Safe Zone: 75% and above
+        </div>
+
+    </div>
+
+    <div class="result-card">
+
+        <div class="progress-container">
+
+            <svg class="progress-ring" width="220" height="220">
+
+                <circle
+                    class="progress-ring-bg"
+                    cx="110"
+                    cy="110"
+                    r="90">
+                </circle>
+
+                <circle
+                    class="progress-ring-circle"
+                    cx="110"
+                    cy="110"
+                    r="90">
+                </circle>
+
+            </svg>
+
+            <div class="progress-text">
+                <span id="percent">0%</span>
+                <small>Attendance</small>
+            </div>
+
+        </div>
+
+        <div id="status" class="status-card">
+            Enter your data
+        </div>
+
+        <div id="needed" class="needed-card">
+            —
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    Tip: Maintain at least 75% attendance.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
